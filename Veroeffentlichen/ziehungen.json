@@ -1,30 +1,5 @@
 [
  {
-  "spiel": "lotto6aus49",
-  "datum": "2025-12-06",
-  "hauptzahlen": [
-   15,
-   26,
-   27,
-   33,
-   35,
-   37
-  ],
-  "zusatzzahlen": [
-   2
-  ]
- },
- {
-  "spiel": "spiel77",
-  "datum": "2025-12-06",
-  "ziffern": "4803002"
- },
- {
-  "spiel": "super6",
-  "datum": "2025-12-06",
-  "ziffern": "037919"
- },
- {
   "spiel": "bingo",
   "datum": "2025-12-07",
   "hauptzahlen": [
@@ -6835,5 +6810,56 @@
   "spiel": "super6",
   "datum": "2026-12-05",
   "ziffern": "272695"
+ },
+ {
+  "spiel": "bingo",
+  "datum": "2026-12-06",
+  "hauptzahlen": [
+   1,
+   3,
+   4,
+   5,
+   12,
+   14,
+   25,
+   29,
+   30,
+   33,
+   37,
+   39,
+   40,
+   43,
+   44,
+   56,
+   63,
+   68,
+   69,
+   70,
+   71,
+   74
+  ],
+  "zusatzzahlen": []
+ },
+ {
+  "spiel": "superchance",
+  "datum": "2026-12-06",
+  "gewinne": [
+   {
+    "serie": "2172",
+    "los": "18981"
+   },
+   {
+    "serie": "2109",
+    "los": "19087"
+   },
+   {
+    "serie": "2119",
+    "los": "56258"
+   },
+   {
+    "serie": "2141",
+    "los": "48449"
+   }
+  ]
  }
 ]
