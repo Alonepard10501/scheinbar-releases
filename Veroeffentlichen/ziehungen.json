@@ -1,20 +1,5 @@
 [
  {
-  "spiel": "eurojackpot",
-  "datum": "2025-12-12",
-  "hauptzahlen": [
-   2,
-   25,
-   27,
-   37,
-   50
-  ],
-  "zusatzzahlen": [
-   2,
-   11
-  ]
- },
- {
   "spiel": "lotto6aus49",
   "datum": "2025-12-13",
   "hauptzahlen": [
@@ -6825,5 +6810,30 @@
    1,
    2
   ]
+ },
+ {
+  "spiel": "lotto6aus49",
+  "datum": "2026-12-12",
+  "hauptzahlen": [
+   4,
+   13,
+   16,
+   24,
+   25,
+   41
+  ],
+  "zusatzzahlen": [
+   3
+  ]
+ },
+ {
+  "spiel": "spiel77",
+  "datum": "2026-12-12",
+  "ziffern": "3005843"
+ },
+ {
+  "spiel": "super6",
+  "datum": "2026-12-12",
+  "ziffern": "341556"
  }
 ]
