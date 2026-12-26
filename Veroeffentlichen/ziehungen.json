@@ -6810,5 +6810,20 @@
   "spiel": "super6",
   "datum": "2026-12-23",
   "ziffern": "257228"
+ },
+ {
+  "spiel": "eurojackpot",
+  "datum": "2026-12-25",
+  "hauptzahlen": [
+   8,
+   29,
+   34,
+   44,
+   49
+  ],
+  "zusatzzahlen": [
+   2,
+   6
+  ]
  }
 ]
