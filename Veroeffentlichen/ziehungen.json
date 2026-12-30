@@ -6810,5 +6810,20 @@
     "los": "20936"
    }
   ]
+ },
+ {
+  "spiel": "eurojackpot",
+  "datum": "2026-12-29",
+  "hauptzahlen": [
+   6,
+   7,
+   21,
+   35,
+   47
+  ],
+  "zusatzzahlen": [
+   4,
+   12
+  ]
  }
 ]
