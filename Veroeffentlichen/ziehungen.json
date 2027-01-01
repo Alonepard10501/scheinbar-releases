@@ -1,30 +1,5 @@
 [
  {
-  "spiel": "lotto6aus49",
-  "datum": "2025-12-31",
-  "hauptzahlen": [
-   3,
-   5,
-   7,
-   28,
-   36,
-   41
-  ],
-  "zusatzzahlen": [
-   5
-  ]
- },
- {
-  "spiel": "spiel77",
-  "datum": "2025-12-31",
-  "ziffern": "4780682"
- },
- {
-  "spiel": "super6",
-  "datum": "2025-12-31",
-  "ziffern": "489281"
- },
- {
   "spiel": "eurojackpot",
   "datum": "2026-01-02",
   "hauptzahlen": [
